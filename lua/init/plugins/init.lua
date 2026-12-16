@@ -29,7 +29,8 @@ return {
 
   {
     "nvim-treesitter/nvim-treesitter",
-    branch = "master",
+    branch = "main",
+    lazy = false,
     build = ":TSUpdate",
     opts = function() return require "init.configs.treesitter" end,
   },
